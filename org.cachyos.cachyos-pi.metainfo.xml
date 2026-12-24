@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: CC0-1.0 -->
+<component type="desktop-application">
+  <id>org.cachyos.cachyos-pi</id>
+  <launchable type="desktop-id">cachyos-pi.desktop</launchable>
+  <name>CachyOS Package Installer</name>
+  <name xml:lang="es">Instalador de paquetes de CachyOS</name>
+  <name xml:lang="fr">Installateur de paquets CachyOS</name>
+  <name xml:lang="ja">CachyOS パッケージインストーラー</name>
+  <name xml:lang="pt_BR">Instalador de Pacotes do CachyOS</name>
+  <name xml:lang="zh_CN">CachyOS 软件包安装器</name>
+  <summary>Install, remove and update apps and packages</summary>
+  <summary xml:lang="es">Instala, quita y actualiza apps y paquetes</summary>
+  <summary xml:lang="fr">Installer, supprimer et mettre à jour des applications et des paquets</summary>
+  <summary xml:lang="ja">アプリやパッケージのインストール、削除、更新</summary>
+  <summary xml:lang="pt_BR">Instale, remova e atualize aplicativos e pacotes</summary>
+  <summary xml:lang="zh_CN">安装、卸载和更新应用及软件包</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <developer id="org.cachyos">
+    <name>CachyOS</name>
+  </developer>
+  <description>
+    <p>
+      A small app store for CachyOS. Browse, install, remove and update packages from the
+      CachyOS and Arch repositories, with icons and descriptions from the AppStream catalog.
+    </p>
+    <p>
+      Packages from the Arch User Repository can be searched and built after opting in. The
+      PKGBUILD and the scripts shipped with a package are shown before a build, and an
+      automatic check marks the lines that deserve a closer look.
+    </p>
+    <ul>
+      <li>Reads the package databases directly, nothing runs as root until you confirm</li>
+      <li>Shows what will be installed or removed before every operation</li>
+      <li>Lists updates for repository and AUR packages</li>
+    </ul>
+  </description>
+  <url type="homepage">https://github.com/CachyOS/packageinstaller</url>
+  <url type="bugtracker">https://github.com/CachyOS/packageinstaller/issues</url>
+  <url type="vcs-browser">https://github.com/CachyOS/packageinstaller</url>
+  <categories>
+    <category>System</category>
+    <category>PackageManager</category>
+  </categories>
+  <provides>
+    <binary>cachyos-pi</binary>
+    <binary>cachyos-pi-scan</binary>
+  </provides>
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="2.1.0" date="2026-12-17" type="development">
+      <description>
+        <p>Select multiple packages to install or remove at once, including AUR packages.</p>
+        <ul>
+          <li>Review package conflicts and choose optional dependencies before installing</li>
+          <li>Check AUR -git packages for new upstream commits</li>
+          <li>Confirm AUR updates directly below the changes</li>
+          <li>See when a package was built and installed</li>
+          <li>Use the system color palette, load custom themes and adjust window opacity</li>
+          <li>Scroll more smoothly with a touchpad</li>
+          <li>New American English, French and Indonesian translations</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.0.2" date="2026-11-27" type="development">
+      <description>
+        <p>Bug fixes and new translations.</p>
+        <ul>
+          <li>Offer the app in Open with for AppImage files</li>
+          <li>New Greek and Japanese translations</li>
+          <li>Updated package list entries</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.0.1" date="2026-11-24" type="development">
+      <description>
+        <p>Bug fixes and new translations.</p>
+        <ul>
+          <li>Fix the missing title bar and window controls on GNOME</li>
+          <li>New Catalan, Italian, Portuguese (Portugal), Spanish and Turkish translations</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.0.0" date="2026-11-12" type="development">
+      <description>
+        <p>Rewritten as a QML application with AUR support and a PKGBUILD check.</p>
+      </description>
+    </release>
+  </releases>
+</component>

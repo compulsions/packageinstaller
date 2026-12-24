@@ -1,5 +1,5 @@
 #!/bin/bash
-# Copyright (C) 2022-2025 Vladislav Nepogodin
+# Copyright (C) 2022-2026 Vladislav Nepogodin
 #
 # This file is part of CachyOS kernel manager.
 #
@@ -99,8 +99,8 @@ if command -v ninja &> /dev/null; then
   _configure_flags+=('-GNinja')
 fi
 
-if command -v mold &> /dev/null; then
-  _configure_flags+=('-DCMAKE_EXE_LINKER_FLAGS="-fuse-ld=mold"')
+if command -v lld &> /dev/null; then
+  _configure_flags+=('-DCMAKE_EXE_LINKER_FLAGS="-fuse-ld=lld"')
 fi
 
 cmake -S . -B ${_buildpath}/${_buildtype} \
@@ -115,7 +115,7 @@ cmake -S . -B ${_buildpath}/${_buildtype} \
 
 cat > build.sh <<EOF
 #!/bin/bash
-# Copyright (C) 2022-2025 Vladislav Nepogodin
+# Copyright (C) 2022-2026 Vladislav Nepogodin
 #
 # This file is part of CachyOS kernel manager.
 #
